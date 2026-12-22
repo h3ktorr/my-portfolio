@@ -26,6 +26,8 @@ export default function Home() {
     <main className="min-h-screen overflow-hidden">
       {/* Hero */}
       <section className="relative grid-pattern flex min-h-fit items-center overflow-hidden pt-24">
+        <div className="hero-glow -top-40 right-[-100px]" />
+
         {/* Ambient lighting */}
         <div className="site-container relative z-10 w-full">
           <div className="mx-auto max-w-5xl text-center">
@@ -95,13 +97,6 @@ export default function Home() {
               problem-solving and building digital experiences.
             </p>
           </div>
-
-          <Link
-            href="/projects"
-            className="flex items-center gap-2 text-sm font-medium text-violet-300 transition hover:text-white"
-          >
-            View all projects <ArrowUpRight size={17} />
-          </Link>
         </div>
 
         <div className="grid gap-7 lg:grid-cols-2">
