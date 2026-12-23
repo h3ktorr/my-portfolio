@@ -7,6 +7,7 @@ import {
   Layers3,
   Sparkles,
 } from "lucide-react";
+import Image from "next/image";
 
 const technologies = [
   "JavaScript",
@@ -15,9 +16,7 @@ const technologies = [
   "Next.js",
   "Tailwind CSS",
   "Node.js",
-  "Prisma",
   "MySQL",
-  "Socket.IO",
   "Git",
 ];
 
@@ -49,12 +48,6 @@ export default function Home() {
               Kelvin Achi
             </h1>
 
-            <h2 className="mt-8 text-xl font-medium leading-relaxed text-zinc-200 sm:text-2xl md:text-3xl">
-              Building digital experiences
-              <br className="hidden sm:block" />
-              that make an impact.
-            </h2>
-
             {/* Description */}
             <p className="mx-auto mt-6 max-w-2xl text-sm leading-8 text-zinc-400 sm:text-base">
               I transform ideas into modern, functional and scalable web
@@ -64,14 +57,6 @@ export default function Home() {
 
             {/* Actions */}
             <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-              <Link
-                href="/projects"
-                className="primary-button inline-flex items-center gap-3 rounded-full px-8 py-4 text-sm font-semibold"
-              >
-                Explore my work
-                <ArrowUpRight size={17} />
-              </Link>
-
               <Link
                 href="/contact"
                 className="secondary-button inline-flex items-center gap-3 rounded-full px-8 py-4 text-sm font-medium text-white"
@@ -142,7 +127,7 @@ export default function Home() {
             <div className="p-6 sm:p-8">
               <div className="mb-3 flex items-center justify-between">
                 <span className="text-xs tracking-widest text-violet-300">
-                  01 / FULL-STACK APPLICATION
+                  01 / FULL-STACK SOCIAL APPLICATION
                 </span>
                 <ArrowUpRight
                   size={20}
@@ -158,7 +143,18 @@ export default function Home() {
               </p>
 
               <div className="mt-6 flex flex-wrap gap-2">
-                {["Next.js", "TypeScript", "Prisma", "MySQL", "Socket.IO"].map(
+                {[
+                  "Next.js",
+                  "React",
+                  "TypeScript",
+                  "Tailwind CSS",
+                  "Prisma",
+                  "MySQL",
+                  "Clerk",
+                  "Socket.IO",
+                  "React Query",
+                  "ImageKit",
+                ].map(
                   (tech) => (
                     <span
                       key={tech}
@@ -177,34 +173,17 @@ export default function Home() {
             href="/projects/lumine"
             className="project-card glass-card group overflow-hidden rounded-2xl"
           >
-            <div className="relative flex h-67.5 items-center justify-center overflow-hidden bg-[#17121e] p-7">
-              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(168,85,247,0.19),transparent_70%)]" />
+            <div className="relative h-67.5 overflow-hidden bg-[#17121e]">
+              <Image
+                src="/lumine-screenshot.png"
+                alt="LUMINE e-commerce website screenshot"
+                fill
+                priority
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover object-top transition duration-500 group-hover:scale-[1.03]"
+              />
 
-              <div className="relative w-full max-w-90 overflow-hidden rounded-xl border border-white/10 bg-[#100e16] p-5 shadow-2xl transition duration-500 group-hover:scale-[1.03]">
-                <div className="mb-5 flex items-center justify-between">
-                  <span className="text-lg font-semibold tracking-wide text-white">
-                    LUMINE<span className="text-violet-400">.</span>
-                  </span>
-                  <span className="rounded-full border border-white/10 px-3 py-1 text-[9px] text-zinc-400">
-                    DIGITAL EXPERIENCE
-                  </span>
-                </div>
-
-                <div className="mb-4 rounded-lg bg-linear-to-br from-violet-500/25 via-purple-500/10 to-transparent p-5">
-                  <div className="mb-3 h-2 w-20 rounded bg-violet-300/40" />
-                  <div className="h-4 w-4/5 rounded bg-white/20" />
-                  <div className="mt-2 h-4 w-3/5 rounded bg-white/10" />
-                  <div className="mt-5 h-7 w-24 rounded-full border border-violet-300/30 bg-violet-400/10" />
-                </div>
-
-                <div className="grid grid-cols-3 gap-2">
-                  <div className="h-10 rounded bg-white/5" />
-                  <div className="h-10 rounded bg-white/5" />
-                  <div className="h-10 rounded bg-white/5" />
-                </div>
-              </div>
-
-              <span className="absolute top-5 right-5 rounded-full border border-white/10 bg-black/30 px-3 py-1 text-[10px] font-medium tracking-widest text-violet-200">
+              <span className="absolute top-5 right-5 rounded-full border border-white/10 bg-black/50 px-3 py-1 text-[10px] font-medium tracking-widest text-violet-200 backdrop-blur-sm">
                 FEATURED PROJECT
               </span>
             </div>
@@ -212,7 +191,7 @@ export default function Home() {
             <div className="p-6 sm:p-8">
               <div className="mb-3 flex items-center justify-between">
                 <span className="text-xs tracking-widest text-violet-300">
-                  02 / WEB DEVELOPMENT
+                  02 / FULL-STACK E-COMMERCE APPLICATION
                 </span>
                 <ArrowUpRight
                   size={20}
@@ -222,13 +201,21 @@ export default function Home() {
 
               <h3 className="text-2xl font-bold">LUMINE</h3>
               <p className="mt-3 text-sm leading-7 text-zinc-400">
-                A web development project showcasing my ability to create
-                engaging digital experiences with thoughtful interfaces and
-                functionality.
+                A modern fashion storefront that combines e-commerce functionality with a visually appealing and immersive user experience.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-2">
-                {["Web Development", "Responsive Design", "User Experience"].map(
+                {[
+                  "Next.js",
+                  "React",
+                  "TypeScript",
+                  "Tailwind CSS",
+                  "Wix Headless",
+                  "Wix Stores",
+                  "Wix Members",
+                  "OAuth 2.0",
+                  "Zustand",
+                ].map(
                   (tech) => (
                     <span
                       key={tech}

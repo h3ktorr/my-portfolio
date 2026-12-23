@@ -101,20 +101,12 @@ export const metadata = {
 
 export default function NoirProjectPage() {
   return (
-    <main className="min-h-screen overflow-hidden pt-24">
+    <main className="min-h-screen overflow-hidden pt-20">
       {/* Hero */}
-      <section className="relative grid-pattern overflow-hidden py-24 sm:py-32">
+      <section className="relative grid-pattern overflow-hidden pb-16">
         <div className="hero-glow -top-40 right-[-100px]" />
 
         <div className="site-container relative z-10">
-          <Link
-            href="/projects"
-            className="inline-flex items-center gap-2 text-sm text-zinc-400 transition hover:text-violet-300"
-          >
-            <ArrowLeft size={16} />
-            Back to projects
-          </Link>
-
           <div className="mt-14">
             <div className="inline-flex items-center gap-2 rounded-full border border-violet-400/20 bg-violet-400/[0.07] px-4 py-2">
               <span className="h-2 w-2 rounded-full bg-violet-400" />
@@ -124,7 +116,7 @@ export default function NoirProjectPage() {
             </div>
 
             <h1 className="mt-7 text-6xl font-bold tracking-tight sm:text-7xl lg:text-8xl">
-              NOIR<span className="gradient-text">.</span>
+              NOIR
             </h1>
 
             <p className="mt-7 max-w-2xl text-lg leading-8 text-zinc-300 sm:text-xl">
@@ -141,19 +133,19 @@ export default function NoirProjectPage() {
 
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
-                href="https://github.com/h3ktorr/noir"
+                href="/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="primary-button inline-flex items-center gap-3 rounded-full px-7 py-3.5 text-sm font-semibold"
               >
-                View source code <ArrowUpRight size={17} />
+                View Live <ArrowUpRight size={17} />
               </Link>
 
               <Link
-                href="/contact"
+                href="https://github.com/h3ktorr/noir"
                 className="secondary-button inline-flex items-center gap-3 rounded-full px-7 py-3.5 text-sm font-medium"
               >
-                Discuss this project
+                View source code <ArrowUpRight size={17} />
               </Link>
             </div>
           </div>
@@ -366,44 +358,8 @@ export default function NoirProjectPage() {
         </div>
       </section>
 
-      {/* Challenges and learning */}
-      <section className="site-container py-20">
-        <div className="grid gap-12 lg:grid-cols-2">
-          <div>
-            <p className="section-label">05 / CHALLENGES</p>
-
-            <h2 className="mt-5 text-3xl font-bold tracking-tight sm:text-4xl">
-              Making different systems work together.
-            </h2>
-          </div>
-
-          <div className="space-y-5 text-sm leading-8 text-zinc-400">
-            <p>
-              One of the biggest engineering challenges was coordinating
-              different parts of the application while keeping the user
-              experience consistent.
-            </p>
-
-            <p>
-              Real-time communication required a separate Socket.IO server,
-              authenticated connections and careful handling of connection
-              state. Database relationships also had to support complex
-              interactions such as follows, blocks, notifications and
-              conversations.
-            </p>
-
-            <p>
-              Working through these challenges strengthened my understanding
-              of full-stack architecture, authentication, data modelling,
-              API security and the importance of testing features together
-              rather than in isolation.
-            </p>
-          </div>
-        </div>
-      </section>
-
       {/* Closing CTA */}
-      <section className="site-container pb-24">
+      <section className="site-container py-24">
         <div className="relative overflow-hidden rounded-3xl border border-violet-400/20 bg-[#151020] px-6 py-16 text-center sm:px-12 sm:py-20">
           <div className="absolute -top-40 left-1/2 h-75 w-125 -translate-x-1/2 rounded-full bg-violet-600/20 blur-[100px]" />
 
@@ -417,18 +373,11 @@ export default function NoirProjectPage() {
             </h2>
 
             <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-zinc-400">
-              Explore more of my work or get in touch to discuss a project
+              Get in touch to discuss a project
               or opportunity.
             </p>
 
             <div className="mt-8 flex flex-wrap justify-center gap-4">
-              <Link
-                href="/projects"
-                className="primary-button inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold"
-              >
-                More projects <ArrowUpRight size={17} />
-              </Link>
-
               <Link
                 href="/contact"
                 className="secondary-button inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-medium"

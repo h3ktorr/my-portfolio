@@ -1,78 +1,118 @@
 
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowLeft,
   ArrowRight,
   ArrowUpRight,
-  Code2,
-  Layers3,
-  Lightbulb,
+  Database,
+  Lock,
   Monitor,
   Palette,
+  ShoppingCart,
   Sparkles,
+  Store,
+  UserShield,
+  Wrench,
 } from "lucide-react";
 
 const technologies = [
-  "React",
   "Next.js",
+  "React",
   "TypeScript",
   "Tailwind CSS",
+  "Wix Headless",
+  "Wix Stores",
+  "Wix Members",
+  "OAuth 2.0",
+  "Zustand",
 ];
 
-const highlights = [
+const features = [
   {
-    icon: Palette,
-    title: "Visual Design",
+    icon: Store,
+    title: "Curated shopping",
     description:
-      "A focus on creating a visually engaging interface with a consistent design language and attention to detail.",
+      "A responsive storefront for browsing menswear and womenswear collections, seasonal edits and new arrivals.",
+  },
+  {
+    icon: ShoppingCart,
+    title: "Complete cart flow",
+    description:
+      "Product selection, cart management and a checkout-oriented shopping experience powered by Wix e-commerce.",
+  },
+  {
+    icon: Database,
+    title: "Dynamic catalogue",
+    description:
+      "Product pages and category collections are populated directly from Wix, keeping catalogue content connected.",
+  },
+  {
+    icon: Lock,
+    title: "Member access",
+    description:
+      "Wix Members authentication supports sign-in, sign-out and account-aware interactions throughout the application.",
   },
   {
     icon: Monitor,
-    title: "Responsive Experience",
+    title: "Responsive experience",
     description:
-      "An interface designed to adapt across different screen sizes and provide a consistent experience on different devices.",
+      "Layouts adapt across desktop and mobile, with dedicated navigation, collection menus and product presentations.",
   },
   {
-    icon: Code2,
-    title: "Modern Development",
+    icon: Wrench,
+    title: "Modular architecture",
     description:
-      "Built with modern web technologies and reusable components to support maintainability and future improvements.",
+      "Reusable collection, product, cart and navigation components keep the storefront consistent and maintainable.",
+  },
+];
+
+const engineering = [
+  {
+    icon: Database,
+    title: "Headless commerce",
+    description:
+      "Integrated the Wix Headless SDK to query products and collections, serving dynamic catalogue data through server components.",
   },
   {
-    icon: Layers3,
-    title: "User Experience",
+    icon: Lock,
+    title: "Authentication",
     description:
-      "Thoughtful layouts, clear navigation and interactions designed around usability and accessibility.",
+      "Used Wix Members with OAuth 2.0 and refresh-token handling for persistent, account-aware sessions.",
+  },
+  {
+    icon: ShoppingCart,
+    title: "Cart state management",
+    description:
+      "Combined server-sourced product data with Zustand state to manage cart interactions and provide immediate UI feedback.",
+  },
+  {
+    icon: UserShield,
+    title: "Server-side data access",
+    description:
+      "Used Next.js server actions and server components to keep Wix credentials and commerce queries off the client.",
   },
 ];
 
 export const metadata = {
   title: "LUMINE — Project Case Study",
   description:
-    "Explore LUMINE, a web development project by Kelvin Achi.",
+    "Explore LUMINE, a full-stack fashion e-commerce application built by Kelvin Achi using Next.js, TypeScript and Wix Headless.",
 };
 
 export default function LumineProjectPage() {
   return (
-    <main className="min-h-screen overflow-hidden pt-24">
+    <main className="min-h-screen overflow-hidden pt-20">
       {/* Hero */}
-      <section className="relative grid-pattern overflow-hidden py-24 sm:py-32">
+      <section className="relative grid-pattern overflow-hidden pb-16">
         <div className="hero-glow -top-40 right-[-100px]" />
 
         <div className="site-container relative z-10">
-          <Link
-            href="/projects"
-            className="inline-flex items-center gap-2 text-sm text-zinc-400 transition hover:text-violet-300"
-          >
-            <ArrowLeft size={16} />
-            Back to projects
-          </Link>
-
           <div className="mt-14">
             <div className="inline-flex items-center gap-2 rounded-full border border-violet-400/20 bg-violet-400/[0.07] px-4 py-2">
               <span className="h-2 w-2 rounded-full bg-violet-400" />
               <span className="text-xs font-medium tracking-widest text-violet-200">
-                WEB DEVELOPMENT PROJECT
+                FULL-STACK E-COMMERCE
               </span>
             </div>
 
@@ -81,180 +121,172 @@ export default function LumineProjectPage() {
             </h1>
 
             <p className="mt-7 max-w-2xl text-lg leading-8 text-zinc-300 sm:text-xl">
-              A digital experience built with a focus on thoughtful
-              interfaces, modern web technologies and user experience.
+              A modern fashion storefront built around a simple, polished
+              shopping experience.
             </p>
 
-            <p className="mt-5 max-w-2xl text-sm leading-8 text-zinc-400">
-              LUMINE represents my approach to building modern web
-              experiences, combining design, development and practical
-              functionality into a cohesive product.
+            <p className="mt-5 max-w-2xl text-sm leading-8 text-zinc-400 sm:text-base">
+              LUMINE brings dynamic product collections, member authentication,
+              cart management and responsive navigation together in a complete
+              headless e-commerce application.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">
-              <Link
-                href="https://github.com/h3ktorr"
+              <a
+                href="https://lumine2-l68m.vercel.app"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="primary-button inline-flex items-center gap-3 rounded-full px-7 py-3.5 text-sm font-semibold"
               >
-                Explore my GitHub <ArrowUpRight size={17} />
-              </Link>
+                View live project <ArrowUpRight size={17} />
+              </a>
 
-              <Link
-                href="/contact"
+              <a
+                href="https://github.com/h3ktorr/lumine2"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="secondary-button inline-flex items-center gap-3 rounded-full px-7 py-3.5 text-sm font-medium"
               >
-                Get in touch
-              </Link>
+                View source code <ArrowUpRight size={17} />
+              </a>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Project visual */}
+      {/* Project screenshot */}
       <section className="site-container pb-20">
-        <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#17121e] p-6 sm:p-12">
+        <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#17121e] p-4 sm:p-8">
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(168,85,247,0.2),transparent_70%)]" />
 
-          <div className="relative mx-auto max-w-4xl overflow-hidden rounded-xl border border-white/10 bg-[#100e16] p-6 shadow-2xl sm:p-10">
-            <div className="flex items-center justify-between border-b border-white/10 pb-6">
-              <span className="text-2xl font-semibold tracking-wide">
-                LUMINE<span className="text-violet-400">.</span>
-              </span>
-
-              <span className="rounded-full border border-white/10 px-3 py-1.5 text-[9px] tracking-widest text-zinc-400">
-                DIGITAL EXPERIENCE
-              </span>
-            </div>
-
-            <div className="mt-8 rounded-xl bg-linear-to-br from-violet-500/25 via-purple-500/10 to-transparent p-7 sm:p-12">
-              <p className="text-xs tracking-widest text-violet-200">
-                CREATIVITY MEETS TECHNOLOGY
-              </p>
-
-              <div className="mt-5 h-6 w-4/5 rounded bg-white/20 sm:h-9" />
-              <div className="mt-3 h-5 w-3/5 rounded bg-white/10 sm:h-7" />
-
-              <div className="mt-8 h-9 w-32 rounded-full border border-violet-300/30 bg-violet-400/10" />
-            </div>
-
-            <div className="mt-5 grid grid-cols-3 gap-3">
-              <div className="h-16 rounded-lg border border-white/5 bg-white/[0.04] sm:h-24" />
-              <div className="h-16 rounded-lg border border-white/5 bg-white/[0.04] sm:h-24" />
-              <div className="h-16 rounded-lg border border-white/5 bg-white/[0.04] sm:h-24" />
-            </div>
+          <div className="relative mx-auto max-w-5xl overflow-hidden rounded-xl border border-white/10 bg-white shadow-2xl">
+            <Image
+              src="/lumine-screenshot.png"
+              alt="LUMINE fashion storefront homepage"
+              width={1600}
+              height={1000}
+              className="h-auto w-full object-cover"
+            />
           </div>
 
           <p className="relative mt-6 text-center text-xs tracking-widest text-zinc-500">
-            LUMINE — PROJECT CONCEPT PREVIEW
+            LUMINE — FASHION E-COMMERCE STOREFRONT
           </p>
         </div>
       </section>
 
       {/* Overview */}
-      <section className="site-container py-16">
+      <section className="site-container pt-8 pb-16">
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <div>
             <p className="section-label">01 / OVERVIEW</p>
 
             <h2 className="mt-5 text-3xl font-bold tracking-tight sm:text-4xl">
-              Bringing an idea to life.
+              Commerce without the friction.
             </h2>
           </div>
 
           <div className="space-y-5 text-sm leading-8 text-zinc-400 sm:text-base">
             <p>
-              LUMINE is one of my web development projects, built to
-              explore the process of translating an idea into a functional
-              digital experience.
+              LUMINE is a fashion e-commerce application built to deliver
+              a complete online shopping experience. Customers can discover
+              collections, explore products, manage their shopping cart and
+              interact with the storefront through member accounts.
             </p>
 
             <p>
-              The project provides an opportunity to apply my knowledge
-              of modern frontend development, component-based architecture
-              and responsive interface design.
+              Rather than relying on a static product catalogue, the
+              application connects to Wix through a headless commerce
+              architecture. This allows product and collection content to
+              be managed independently from the frontend.
             </p>
 
             <p>
-              It also reflects my interest in building products where
-              visual presentation and practical functionality work
-              together.
+              The project combines a custom Next.js interface with Wix
+              commerce services, authentication and client-side state
+              management to create a connected shopping experience.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Highlights */}
+      {/* Key features */}
       <section className="border-y border-white/[0.06] bg-white/[0.02] py-20">
         <div className="site-container">
           <div className="mb-12">
-            <p className="section-label">02 / PROJECT HIGHLIGHTS</p>
+            <p className="section-label">02 / KEY FEATURES</p>
 
             <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-5xl">
-              Built with <span className="gradient-text">intention.</span>
+              What makes LUMINE <span className="gradient-text">work.</span>
             </h2>
 
             <p className="mt-5 max-w-xl text-sm leading-7 text-zinc-400">
-              Some of the development principles reflected in this project.
+              A focused set of experiences designed to make fashion discovery,
+              browsing and purchasing feel natural.
             </p>
           </div>
 
-          <div className="grid gap-5 sm:grid-cols-2">
-            {highlights.map((item) => {
-              const Icon = item.icon;
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {features.map((feature) => {
+              const Icon = feature.icon;
 
               return (
-                <div
-                  key={item.title}
-                  className="glass-card rounded-2xl p-7 transition duration-300 hover:border-violet-400/30"
+                <article
+                  key={feature.title}
+                  className="glass-card rounded-2xl p-7 transition duration-300 hover:-translate-y-1 hover:border-violet-400/30"
                 >
-                  <Icon size={26} className="text-violet-400" />
+                  <Icon size={25} className="text-violet-400" />
 
                   <h3 className="mt-6 text-lg font-semibold">
-                    {item.title}
+                    {feature.title}
                   </h3>
 
                   <p className="mt-3 text-sm leading-7 text-zinc-400">
-                    {item.description}
+                    {feature.description}
                   </p>
-                </div>
+                </article>
               );
             })}
           </div>
         </div>
       </section>
 
-      {/* Development approach */}
+      {/* Engineering */}
       <section className="site-container py-20">
-        <div className="grid gap-12 lg:grid-cols-2">
-          <div>
-            <p className="section-label">03 / DEVELOPMENT APPROACH</p>
+        <div className="mb-12">
+          <p className="section-label">03 / UNDER THE HOOD</p>
 
-            <h2 className="mt-5 text-3xl font-bold tracking-tight sm:text-4xl">
-              Turning concepts into working experiences.
-            </h2>
-          </div>
+          <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-5xl">
+            The engineering <span className="gradient-text">behind it.</span>
+          </h2>
 
-          <div className="space-y-5 text-sm leading-8 text-zinc-400">
-            <p>
-              My approach to LUMINE involved breaking the interface into
-              manageable components and focusing on consistency across
-              the application.
-            </p>
+          <p className="mt-5 max-w-2xl text-sm leading-7 text-zinc-400">
+            LUMINE connects a headless commerce API, member authentication,
+            client-side state and server-rendered Next.js interfaces.
+          </p>
+        </div>
 
-            <p>
-              I used modern web development tools to structure the project,
-              implement its interface and build a foundation that can
-              support future improvements.
-            </p>
+        <div className="grid gap-5 sm:grid-cols-2">
+          {engineering.map((item) => {
+            const Icon = item.icon;
 
-            <p>
-              The experience reinforced the importance of maintainable
-              code, responsive layouts and paying attention to the details
-              that make a digital product feel complete.
-            </p>
-          </div>
+            return (
+              <article
+                key={item.title}
+                className="glass-card rounded-2xl border border-white/[0.06] p-7"
+              >
+                <Icon size={25} className="text-violet-400" />
+
+                <h3 className="mt-5 text-lg font-semibold">
+                  {item.title}
+                </h3>
+
+                <p className="mt-3 text-sm leading-7 text-zinc-400">
+                  {item.description}
+                </p>
+              </article>
+            );
+          })}
         </div>
       </section>
 
@@ -262,14 +294,15 @@ export default function LumineProjectPage() {
       <section className="border-y border-white/[0.06] bg-white/[0.02] py-20">
         <div className="site-container">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="section-label">04 / TECHNOLOGIES</p>
+            <p className="section-label">04 / TECHNOLOGY STACK</p>
 
             <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
-              Tools behind <span className="gradient-text">LUMINE.</span>
+              Built with modern <span className="gradient-text">tools.</span>
             </h2>
 
             <p className="mt-4 text-sm leading-7 text-zinc-400">
-              Technologies used in the project.
+              The technologies used across the interface, commerce backend,
+              authentication and application state.
             </p>
           </div>
 
@@ -291,31 +324,42 @@ export default function LumineProjectPage() {
         <div className="mx-auto max-w-3xl text-center">
           <Sparkles size={28} className="mx-auto text-violet-400" />
 
-          <p className="section-label mt-6">MORE TO EXPLORE</p>
+          <p className="section-label mt-6">EXPLORE LUMINE</p>
 
           <h2 className="mt-5 text-3xl font-bold tracking-tight sm:text-5xl">
-            Every project is another{" "}
-            <span className="gradient-text">opportunity to grow.</span>
+            Interested in what
+            <span className="gradient-text"> I'm building?</span>
           </h2>
 
           <p className="mx-auto mt-6 max-w-xl text-sm leading-8 text-zinc-400">
-            I'm always looking for new challenges, interesting ideas and
-            opportunities to build useful digital products.
+            Explore the live storefront or take a closer look at the
+            implementation behind the project.
           </p>
 
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <Link
-              href="/projects"
+            <a
+              href="https://lumine2-l68m.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
               className="primary-button inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold"
             >
-              More projects <ArrowRight size={17} />
-            </Link>
+              Visit LUMINE <ArrowUpRight size={17} />
+            </a>
+
+            <a
+              href="https://github.com/h3ktorr/lumine2"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="secondary-button inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-medium"
+            >
+              Source code <ArrowUpRight size={17} />
+            </a>
 
             <Link
               href="/contact"
               className="secondary-button inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-medium"
             >
-              Contact me <ArrowUpRight size={17} />
+              Contact me <ArrowRight size={17} />
             </Link>
           </div>
         </div>

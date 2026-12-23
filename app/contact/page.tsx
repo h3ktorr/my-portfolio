@@ -18,13 +18,13 @@ export const metadata = {
 
 export default function ContactPage() {
   return (
-    <main className="relative min-h-screen overflow-hidden pt-24">
+    <main className="relative min-h-screen overflow-hidden pt-20">
       {/* Background decoration */}
       <div className="pointer-events-none absolute left-1/2 top-20 -z-10 h-125 w-125 -translate-x-1/2 rounded-full bg-violet-600/10 blur-[130px]" />
 
       <div className="site-container">
         {/* Hero */}
-        <section className="relative flex min-h-[75vh] flex-col items-center justify-center py-24 text-center">
+        <section className="relative flex min-h-[75vh] flex-col items-center justify-center py-16 text-center">
           <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-violet-400/20 bg-violet-400/10 px-4 py-2 text-sm text-violet-300">
             <MessageCircle size={15} />
             Let's build something together
@@ -46,33 +46,6 @@ export default function ContactPage() {
             projects, and collaborations. Whether you have an idea to bring
             to life or simply want to connect, I'd love to hear from you.
           </p>
-
-          <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row">
-            <a
-              href={`mailto:${email}?subject=Let's%20work%20together`}
-              className="primary-button inline-flex items-center gap-3"
-            >
-              <Mail size={18} />
-              Send me an email
-              <ArrowUpRight size={17} />
-            </a>
-
-            <Link
-              href="/projects"
-              className="secondary-button inline-flex items-center gap-2"
-            >
-              Explore my work
-              <ArrowRight size={17} />
-            </Link>
-          </div>
-
-          <a
-            href="#contact-details"
-            aria-label="Scroll to contact details"
-            className="absolute bottom-8 flex h-11 w-11 items-center justify-center rounded-full border border-white/10 text-white/50 transition hover:border-violet-400/40 hover:text-violet-300"
-          >
-            <ArrowDown size={18} />
-          </a>
         </section>
 
         {/* Contact details */}
@@ -163,14 +136,6 @@ export default function ContactPage() {
               Have an opportunity, a question, or an idea you'd like to
               discuss? My inbox is always open.
             </p>
-
-            <a
-              href={`mailto:${email}?subject=Hello%20Kelvin`}
-              className="primary-button relative mt-8 inline-flex items-center gap-3"
-            >
-              Let's connect
-              <ArrowUpRight size={18} />
-            </a>
           </div>
         </section>
       </div>

@@ -62,7 +62,7 @@ export const metadata = {
 
 export default function AboutPage() {
   return (
-    <main className="min-h-screen overflow-hidden pt-24">
+    <main className="min-h-screen overflow-hidden pt-20">
       {/* Page introduction */}
       <section className="relative grid-pattern overflow-hidden py-16">
         <div className="hero-glow -top-40 right-[-100px]" />
@@ -115,7 +115,7 @@ export default function AboutPage() {
               I'm continuously learning, experimenting and challenging
               myself with projects that push my abilities further. My goal
               is to build software that is not only visually appealing but
-              also reliable, useful and thoughtfully engineered.
+              also reliable, useful and engineered thoughtfully.
             </p>
           </div>
         </div>
@@ -136,9 +136,6 @@ export default function AboutPage() {
                 <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
                   <span className="text-xs font-semibold tracking-widest text-violet-300">
                     ACADEMIC BACKGROUND
-                  </span>
-                  <span className="text-xs text-zinc-500">
-                    Graduated 2023
                   </span>
                 </div>
 
@@ -279,13 +276,6 @@ export default function AboutPage() {
               className="primary-button mt-8 inline-flex items-center gap-3 rounded-full px-7 py-3.5 text-sm font-semibold"
             >
               Let's talk <ArrowUpRight size={17} />
-            </Link>
-
-            <Link
-              href="/projects"
-              className="mt-6 inline-flex items-center gap-2 text-sm text-zinc-400 transition hover:text-white"
-            >
-              Explore my projects <ArrowRight size={16} />
             </Link>
           </div>
         </div>
