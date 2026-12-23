@@ -65,7 +65,7 @@ export default function AboutPage() {
     <main className="min-h-screen overflow-hidden pt-20">
       {/* Page introduction */}
       <section className="relative grid-pattern overflow-hidden py-16">
-        <div className="hero-glow -top-40 right-[-100px]" />
+        <div className="hero-glow -top-40 -right-25" />
 
         <div className="site-container relative z-10">
           <p className="section-label">GET TO KNOW ME</p>
@@ -122,13 +122,13 @@ export default function AboutPage() {
       </section>
 
       {/* Education */}
-      <section className="border-y border-white/[0.06] bg-white/[0.02] pt-20 pb-4">
+      <section className="border-y border-white/6 bg-white/2 pt-20 pb-4">
         <div className="site-container">
           <p className="section-label">02 / EDUCATION & BACKGROUND</p>
 
           <div className="mt-8 glass-card rounded-2xl p-7 sm:p-10">
             <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-violet-400/20 bg-violet-400/[0.08]">
+              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-violet-400/20 bg-violet-400/8">
                 <GraduationCap size={27} className="text-violet-300" />
               </div>
 
@@ -200,7 +200,7 @@ export default function AboutPage() {
       </section>
 
       {/* Technologies */}
-      <section className="border-y border-white/[0.06] bg-white/[0.02] pt-20 pb-10">
+      <section className="border-y border-white/6 bg-white/2 pt-20 pb-10">
         <div className="site-container">
           <div className="mx-auto mb-12 max-w-2xl text-center">
             <p className="section-label">04 / MY TOOLKIT</p>
@@ -231,7 +231,7 @@ export default function AboutPage() {
       {/* Philosophy */}
       <section className="site-container py-24">
         <div className="mx-auto max-w-3xl text-center">
-          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl border border-violet-400/20 bg-violet-400/[0.08]">
+          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl border border-violet-400/20 bg-violet-400/8">
             <Lightbulb size={27} className="text-violet-300" />
           </div>
 

@@ -104,7 +104,7 @@ export default function NoirProjectPage() {
     <main className="min-h-screen overflow-hidden pt-20">
       {/* Hero */}
       <section className="relative grid-pattern overflow-hidden pb-16">
-        <div className="hero-glow -top-40 right-[-100px]" />
+        <div className="hero-glow -top-40 -right-25" />
 
         <div className="site-container relative z-10">
           <div className="mt-14">
@@ -170,7 +170,7 @@ export default function NoirProjectPage() {
 
             <div className="mt-7 grid gap-5 md:grid-cols-[1fr_220px]">
               <div className="space-y-5">
-                <div className="rounded-xl border border-white/10 bg-white/[0.025] p-5">
+                <div className="rounded-xl border border-white/10 bg-white/2.5 p-5">
                   <div className="mb-5 flex items-center gap-3">
                     <div className="h-9 w-9 rounded-full bg-violet-400/20" />
                     <div className="space-y-2">
@@ -180,7 +180,7 @@ export default function NoirProjectPage() {
                   </div>
 
                   <div className="h-3 w-4/5 rounded bg-white/10" />
-                  <div className="mt-3 h-3 w-3/5 rounded bg-white/[0.06]" />
+                  <div className="mt-3 h-3 w-3/5 rounded bg-white/6" />
                   <div className="mt-5 h-32 rounded-lg border border-violet-400/10 bg-violet-500/10 sm:h-48" />
 
                   <div className="mt-5 flex gap-5">
@@ -190,15 +190,15 @@ export default function NoirProjectPage() {
                   </div>
                 </div>
 
-                <div className="rounded-xl border border-white/10 bg-white/[0.025] p-5">
+                <div className="rounded-xl border border-white/10 bg-white/2.5 p-5">
                   <div className="h-3 w-2/5 rounded bg-white/10" />
-                  <div className="mt-4 h-3 w-full rounded bg-white/[0.06]" />
-                  <div className="mt-2 h-3 w-3/4 rounded bg-white/[0.06]" />
+                  <div className="mt-4 h-3 w-full rounded bg-white/6" />
+                  <div className="mt-2 h-3 w-3/4 rounded bg-white/6" />
                 </div>
               </div>
 
               <div className="hidden space-y-4 md:block">
-                <div className="rounded-xl border border-white/10 bg-white/[0.025] p-4">
+                <div className="rounded-xl border border-white/10 bg-white/2.5 p-4">
                   <div className="mb-4 h-3 w-20 rounded bg-violet-400/30" />
                   {[1, 2, 3].map((item) => (
                     <div key={item} className="mb-4 flex items-center gap-3">
@@ -208,7 +208,7 @@ export default function NoirProjectPage() {
                   ))}
                 </div>
 
-                <div className="rounded-xl border border-white/10 bg-white/[0.025] p-4">
+                <div className="rounded-xl border border-white/10 bg-white/2.5 p-4">
                   <div className="h-3 w-24 rounded bg-violet-400/30" />
                   <div className="mt-5 h-14 rounded-lg bg-white/5" />
                   <div className="mt-3 h-14 rounded-lg bg-white/5" />
@@ -256,7 +256,7 @@ export default function NoirProjectPage() {
       </section>
 
       {/* Features */}
-      <section className="border-y border-white/[0.06] bg-white/[0.02] py-20">
+      <section className="border-y border-white/6 bg-white/2 py-20">
         <div className="site-container">
           <div className="mb-12">
             <p className="section-label">02 / KEY FEATURES</p>
@@ -330,7 +330,7 @@ export default function NoirProjectPage() {
       </section>
 
       {/* Technology stack */}
-      <section className="border-y border-white/[0.06] bg-white/[0.02] py-20">
+      <section className="border-y border-white/6 bg-white/2 py-20">
         <div className="site-container">
           <div className="mx-auto max-w-2xl text-center">
             <p className="section-label">04 / TECHNOLOGY STACK</p>

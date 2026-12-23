@@ -105,7 +105,7 @@ export default function LumineProjectPage() {
     <main className="min-h-screen overflow-hidden pt-20">
       {/* Hero */}
       <section className="relative grid-pattern overflow-hidden pb-16">
-        <div className="hero-glow -top-40 right-[-100px]" />
+        <div className="hero-glow -top-40 -right-25" />
 
         <div className="site-container relative z-10">
           <div className="mt-14">
@@ -211,7 +211,7 @@ export default function LumineProjectPage() {
       </section>
 
       {/* Key features */}
-      <section className="border-y border-white/[0.06] bg-white/[0.02] py-20">
+      <section className="border-y border-white/6 bg-white/2 py-20">
         <div className="site-container">
           <div className="mb-12">
             <p className="section-label">02 / KEY FEATURES</p>
@@ -273,7 +273,7 @@ export default function LumineProjectPage() {
             return (
               <article
                 key={item.title}
-                className="glass-card rounded-2xl border border-white/[0.06] p-7"
+                className="glass-card rounded-2xl border border-white/6 p-7"
               >
                 <Icon size={25} className="text-violet-400" />
 
@@ -291,7 +291,7 @@ export default function LumineProjectPage() {
       </section>
 
       {/* Technologies */}
-      <section className="border-y border-white/[0.06] bg-white/[0.02] py-20">
+      <section className="border-y border-white/6 bg-white/2 py-20">
         <div className="site-container">
           <div className="mx-auto max-w-2xl text-center">
             <p className="section-label">04 / TECHNOLOGY STACK</p>

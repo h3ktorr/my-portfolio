@@ -25,7 +25,7 @@ export default function Home() {
     <main className="min-h-screen overflow-hidden">
       {/* Hero */}
       <section className="relative grid-pattern flex min-h-fit items-center overflow-hidden pt-24">
-        <div className="hero-glow -top-40 right-[-100px]" />
+        <div className="hero-glow -top-40 -right-25" />
 
         {/* Ambient lighting */}
         <div className="site-container relative z-10 w-full">

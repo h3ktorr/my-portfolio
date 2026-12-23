@@ -64,7 +64,7 @@ export default function Navbar() {
       <div
         onClick={() => setMenuOpen(false)}
         aria-hidden="true"
-        className={`fixed inset-0 z-[60] bg-black/60 backdrop-blur-sm transition-opacity duration-300 md:hidden ${
+        className={`fixed inset-0 z-60 bg-black/60 backdrop-blur-sm transition-opacity duration-300 md:hidden ${
           menuOpen
             ? "pointer-events-auto opacity-100"
             : "pointer-events-none opacity-0"
@@ -75,7 +75,7 @@ export default function Navbar() {
       <aside
         aria-label="Mobile navigation"
         aria-hidden={!menuOpen}
-        className={`fixed right-0 top-0 z-[70] flex h-dvh w-[min(320px,85vw)] flex-col border-l border-white/10 bg-[#0d0b13] p-7 shadow-2xl transition-transform duration-300 ease-in-out md:hidden ${
+        className={`fixed right-0 top-0 z-70 flex h-dvh w-[min(320px,85vw)] flex-col border-l border-white/10 bg-[#0d0b13] p-7 shadow-2xl transition-transform duration-300 ease-in-out md:hidden ${
           menuOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >
@@ -101,7 +101,7 @@ export default function Navbar() {
               href={link.href}
               onClick={() => setMenuOpen(false)}
               tabIndex={menuOpen ? 0 : -1}
-              className="border-b border-white/[0.06] py-5 text-lg font-medium text-zinc-300 transition hover:text-violet-300"
+              className="border-b border-white/6 py-5 text-lg font-medium text-zinc-300 transition hover:text-violet-300"
             >
               {link.label}
             </Link>
