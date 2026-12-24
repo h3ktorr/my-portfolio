@@ -13,6 +13,7 @@ import {
   Users,
   Zap,
 } from "lucide-react";
+import Image from "next/image";
 
 const technologies = [
   "Next.js",
@@ -157,64 +158,14 @@ export default function NoirProjectPage() {
         <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#100d18] p-6 sm:p-12">
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(124,58,237,0.18),transparent_70%)]" />
 
-          <div className="relative mx-auto max-w-4xl rounded-xl border border-white/10 bg-[#0b0a10] p-5 shadow-2xl sm:p-8">
-            <div className="flex items-center justify-between border-b border-white/10 pb-5">
-              <span className="text-xl font-bold tracking-widest">
-                NOIR<span className="text-violet-400">.</span>
-              </span>
-
-              <span className="text-xs text-zinc-500">
-                SOCIAL EXPERIENCE
-              </span>
-            </div>
-
-            <div className="mt-7 grid gap-5 md:grid-cols-[1fr_220px]">
-              <div className="space-y-5">
-                <div className="rounded-xl border border-white/10 bg-white/2.5 p-5">
-                  <div className="mb-5 flex items-center gap-3">
-                    <div className="h-9 w-9 rounded-full bg-violet-400/20" />
-                    <div className="space-y-2">
-                      <div className="h-2.5 w-24 rounded bg-white/20" />
-                      <div className="h-2 w-16 rounded bg-white/10" />
-                    </div>
-                  </div>
-
-                  <div className="h-3 w-4/5 rounded bg-white/10" />
-                  <div className="mt-3 h-3 w-3/5 rounded bg-white/6" />
-                  <div className="mt-5 h-32 rounded-lg border border-violet-400/10 bg-violet-500/10 sm:h-48" />
-
-                  <div className="mt-5 flex gap-5">
-                    <div className="h-2 w-12 rounded bg-white/10" />
-                    <div className="h-2 w-12 rounded bg-white/10" />
-                    <div className="h-2 w-12 rounded bg-white/10" />
-                  </div>
-                </div>
-
-                <div className="rounded-xl border border-white/10 bg-white/2.5 p-5">
-                  <div className="h-3 w-2/5 rounded bg-white/10" />
-                  <div className="mt-4 h-3 w-full rounded bg-white/6" />
-                  <div className="mt-2 h-3 w-3/4 rounded bg-white/6" />
-                </div>
-              </div>
-
-              <div className="hidden space-y-4 md:block">
-                <div className="rounded-xl border border-white/10 bg-white/2.5 p-4">
-                  <div className="mb-4 h-3 w-20 rounded bg-violet-400/30" />
-                  {[1, 2, 3].map((item) => (
-                    <div key={item} className="mb-4 flex items-center gap-3">
-                      <div className="h-8 w-8 rounded-full bg-white/10" />
-                      <div className="h-2 w-20 rounded bg-white/10" />
-                    </div>
-                  ))}
-                </div>
-
-                <div className="rounded-xl border border-white/10 bg-white/2.5 p-4">
-                  <div className="h-3 w-24 rounded bg-violet-400/30" />
-                  <div className="mt-5 h-14 rounded-lg bg-white/5" />
-                  <div className="mt-3 h-14 rounded-lg bg-white/5" />
-                </div>
-              </div>
-            </div>
+          <div className="relative mx-auto max-w-5xl overflow-hidden rounded-xl border border-white/10 bg-white shadow-2xl">
+            <Image
+              src="/noir-screenshot.png"
+              alt="NOIR social application screenshot"
+              width={1600}
+              height={1000}
+              className="h-auto w-full object-cover"
+            />
           </div>
 
           <p className="relative mt-6 text-center text-xs tracking-widest text-zinc-500">

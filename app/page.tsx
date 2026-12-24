@@ -90,36 +90,17 @@ export default function Home() {
             href="/projects/noir"
             className="project-card glass-card group overflow-hidden rounded-2xl"
           >
-            <div className="relative flex h-67.5 items-center justify-center overflow-hidden bg-[#15111f] p-7">
-              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(124,58,237,0.22),transparent_70%)]" />
+            <div className="relative aspect-video overflow-hidden bg-[#17121e] sm:aspect-auto sm:h-67.5">
+              <Image
+                src="/noir-screenshot.png"
+                alt="NOIR social application screenshot"
+                fill
+                priority
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-contain sm:object-cover sm:object-top transition duration-500 group-hover:scale-[1.03]"
+              />
 
-              <div className="relative w-full max-w-90 rounded-xl border border-white/10 bg-[#0c0b12] p-4 shadow-2xl transition duration-500 group-hover:scale-[1.03]">
-                <div className="mb-4 flex items-center justify-between border-b border-white/8 pb-3">
-                  <span className="text-sm font-bold tracking-widest text-white">
-                    NOIR<span className="text-violet-400">.</span>
-                  </span>
-                  <div className="flex gap-2">
-                    <span className="h-5 w-5 rounded-full bg-violet-400/20" />
-                    <span className="h-5 w-5 rounded-full bg-zinc-700" />
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-[1fr_85px] gap-3">
-                  <div className="space-y-3">
-                    <div className="h-3 w-2/3 rounded bg-white/10" />
-                    <div className="h-20 rounded-lg border border-white/10 bg-violet-500/10" />
-                    <div className="h-3 w-full rounded bg-white/[0.07]" />
-                    <div className="h-3 w-3/4 rounded bg-white/[0.07]" />
-                  </div>
-                  <div className="space-y-2">
-                    <div className="h-9 rounded-lg bg-white/5" />
-                    <div className="h-9 rounded-lg bg-white/5" />
-                    <div className="h-9 rounded-lg bg-violet-500/10" />
-                  </div>
-                </div>
-              </div>
-
-              <span className="absolute top-5 right-5 rounded-full border border-white/10 bg-black/30 px-3 py-1 text-[10px] font-medium tracking-widest text-violet-200">
+              <span className="absolute top-5 right-5 rounded-full border border-white/10 bg-black/50 px-3 py-1 text-[10px] font-medium tracking-widest text-violet-200 backdrop-blur-sm">
                 FEATURED PROJECT
               </span>
             </div>
@@ -173,14 +154,14 @@ export default function Home() {
             href="/projects/lumine"
             className="project-card glass-card group overflow-hidden rounded-2xl"
           >
-            <div className="relative h-67.5 overflow-hidden bg-[#17121e]">
+            <div className="relative aspect-video overflow-hidden bg-[#17121e] sm:aspect-auto sm:h-67.5">
               <Image
                 src="/lumine-screenshot.png"
                 alt="LUMINE e-commerce website screenshot"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover object-top transition duration-500 group-hover:scale-[1.03]"
+                className="object-contain sm:object-cover sm:object-top transition duration-500 group-hover:scale-[1.03]"
               />
 
               <span className="absolute top-5 right-5 rounded-full border border-white/10 bg-black/50 px-3 py-1 text-[10px] font-medium tracking-widest text-violet-200 backdrop-blur-sm">
